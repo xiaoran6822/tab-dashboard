@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Dashboard · 标签页仪表盘",
+  "version": "1.0.0",
+  "description": "分组卡片网格布局 + 内部纵向列表，常用网址流式卡片右上角删除，支持添加书签。",
+  "permissions": ["tabs", "storage", "bookmarks"],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "action": {
+    "default_title": "标签页仪表盘"
+  }
+}
